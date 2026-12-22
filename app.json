@@ -1,0 +1,7 @@
+{
+ "version_code": 35,
+ "version_name": "4.4",
+ "apk_url": "https://github.com/qatarocha/syz-app-updates/releases/download/v4.4/syz-4.4.apk",
+ "sha256": "eb7595f2183f0e10988c0a81d5d8544e7adf56ce18259f5e7c91ca8957e7fc76",
+ "notas": "Facebook direto corrigido (reel video_insights, post composto); card X sem duplicado; cronometro da atualizacao; comandos anti-duplicacao com updateMask"
+}

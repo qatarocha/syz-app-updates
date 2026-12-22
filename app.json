@@ -1,7 +1,7 @@
 {
- "version_code": 36,
- "version_name": "4.5",
- "apk_url": "https://github.com/qatarocha/syz-app-updates/releases/download/v4.5/syz-4.5.apk",
- "sha256": "84797f697662f22ea9f115576f25140014aaeae2e9aa7edc0d6db321f20ba707",
- "notas": "Atualizacao online pelo GitHub (manifesto raw + APK release); Firestore/Hosting reserva; mascara comando com detalhe preservando heartbeat"
+ "version_code": 38,
+ "version_name": "4.7",
+ "apk_url": "https://github.com/qatarocha/syz-app-updates/releases/download/v4.7/syz-4.7.apk",
+ "sha256": "44e00ec80371efb1857000ede921bb6c919483357765cd3869835ff033a18ca6",
+ "notas": "IA ao vivo 24h (servico em primeiro plano + job, isencao de bateria em Configuracoes); Facebook #190: deriva token da Pagina do token completo; Gemini economico sob demanda (nao e zero tokens); IA com contexto completo, changelog detalhado e registro de acoes; mascara comando 11 campos com detalhe; suporte sem detalhe recusado"
 }
